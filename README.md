@@ -10,6 +10,8 @@ Hi, I'm Sumin 👋 I like building things to see how they work, and writing down
 
 - **[kafka-hands-on](https://github.com/Hongmebuilding/kafka-hands-on)**: a Kafka broker in plain Java with no external dependencies. Passed all 25 stages of the CodeCrafters challenge.
 - **[RAG-PEFT-LLM](https://github.com/Hongmebuilding/RAG-PEFT-LLM-)**: a customer-support LLM built with RAG and PEFT, from data preprocessing to LoRA fine-tuning.
+- **[dental-claim-helper](https://github.com/Hongmebuilding/dental-claim-helper)**: a chatbot prototype that answers dental insurance coverage questions. A rule engine makes every decision, and all patient data is fictional.
+- **[Docker-Kubernetes-Model-Deployment](https://github.com/Hongmebuilding/Docker-Kubernetes-Model-Deployment)**: deployment practice with Docker and Kubernetes, including blue-green, canary and CI/CD.
 
 ### Stack
 
