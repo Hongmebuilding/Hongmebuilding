@@ -1,0 +1,35 @@
+name: Contribution snake
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 15 * * *" # 00:17 KST, daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#3D0A22&color_dots=#F5EDF0,#FFD3E3,#FFA3C5,#FF6FA3,#D42E6E
+            dist/snake-dark.svg?color_snake=#FFF5F8&color_dots=#21262D,#5C1A38,#A32C60,#FF6FA3,#FFC2D8
+
+      - name: Publish to the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snake.svg snake-dark.svg
+          git commit -q -m "Update contribution snake"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
