@@ -1,34 +1,31 @@
-### Welcome, i'm SUMIN LEE 👋
+<img src="./assets/banner.svg" width="100%" alt="Sumin Lee" />
 
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JPA](https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white)
-![MyBatis](https://img.shields.io/badge/MyBatis-000000?style=flat-square&logo=databricks&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
+Hi, I'm Sumin 👋 I like building things to see how they work, and writing down what I learn.
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+[![Tistory](https://img.shields.io/badge/Blog-FF8FB8?style=for-the-badge&logo=tistory&logoColor=3D0A22&labelColor=FF8FB8)](https://code-sumin.tistory.com/)
+[![GitBook](https://img.shields.io/badge/TIL-FF8FB8?style=for-the-badge&logo=gitbook&logoColor=3D0A22&labelColor=FF8FB8)](https://leesumins-organization.gitbook.io/til/)
+[![Gmail](https://img.shields.io/badge/Email-FF8FB8?style=for-the-badge&logo=gmail&logoColor=3D0A22&labelColor=FF8FB8)](mailto:survd0404@gmail.com)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+### Projects
 
+- **[kafka-hands-on](https://github.com/Hongmebuilding/kafka-hands-on)**: a Kafka broker in plain Java with no external dependencies. Passed all 25 stages of the CodeCrafters challenge.
+- **[RAG-PEFT-LLM](https://github.com/Hongmebuilding/RAG-PEFT-LLM-)**: a customer-support LLM built with RAG and PEFT, from data preprocessing to LoRA fine-tuning.
 
-[![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:survd0404@gmail.com)](survd0404@gmail.com)
-  [![Tistory Badge](https://img.shields.io/badge/Tistory-FF5722?style=flat-square&logo=tistory&logoColor=white)](https://code-sumin.tistory.com/)
-[![GitBook Badge](https://img.shields.io/badge/Gitbook-%23BBDDE5?style=flat-square&logo=Gitbook&logoColor=white)](https://leesumins-organization.gitbook.io/til/)
+### Stack
 
-<!--
-**Hongmebuilding/Hongmebuilding** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Java](https://img.shields.io/badge/Java-3D0A22?style=flat-square&logo=openjdk&logoColor=FFA3C5)
+![JPA](https://img.shields.io/badge/JPA-3D0A22?style=flat-square&logo=hibernate&logoColor=FFA3C5)
+![Kafka](https://img.shields.io/badge/Kafka-3D0A22?style=flat-square&logo=apachekafka&logoColor=FFA3C5)
+![Python](https://img.shields.io/badge/Python-3D0A22?style=flat-square&logo=python&logoColor=FFA3C5)
+![PyTorch](https://img.shields.io/badge/PyTorch-3D0A22?style=flat-square&logo=pytorch&logoColor=FFA3C5)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-3D0A22?style=flat-square&logo=huggingface&logoColor=FFA3C5)
+![AWS](https://img.shields.io/badge/AWS-3D0A22?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-3D0A22?style=flat-square&logo=terraform&logoColor=FFA3C5)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3D0A22?style=flat-square&logo=githubactions&logoColor=FFA3C5)
 
-Here are some ideas to get you started:
+### Contributions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hongmebuilding/Hongmebuilding/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Hongmebuilding/Hongmebuilding/output/snake.svg" width="100%" alt="Snake eating my GitHub contribution graph" />
+</picture>
